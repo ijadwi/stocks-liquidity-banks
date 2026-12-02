@@ -1148,15 +1148,5 @@
   "new": "$505",
   "date": "2026-09-03",
   "source": "Yahoo Finance"
- },
- {
-  "name": "AAPL",
-  "ticker": "AAPL",
-  "bank": "Morgan Stanley",
-  "rec": "Overweight",
-  "prev": "$360",
-  "new": "$360",
-  "date": "2026-09-02",
-  "source": "Yahoo Finance"
  }
 ]
