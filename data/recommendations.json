@@ -1128,25 +1128,5 @@
   "new": "$515",
   "date": "2026-09-04",
   "source": "Yahoo Finance"
- },
- {
-  "name": "آمازون",
-  "ticker": "AMZN",
-  "bank": "Wells Fargo",
-  "rec": "Overweight",
-  "prev": "$328",
-  "new": "$338",
-  "date": "2026-09-03",
-  "source": "Yahoo Finance"
- },
- {
-  "name": "AVGO",
-  "ticker": "AVGO",
-  "bank": "Morgan Stanley",
-  "rec": "Overweight",
-  "prev": "$502",
-  "new": "$505",
-  "date": "2026-09-03",
-  "source": "Yahoo Finance"
  }
 ]
