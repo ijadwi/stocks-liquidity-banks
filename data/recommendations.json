@@ -1118,15 +1118,5 @@
   "new": "$820",
   "date": "2026-09-10",
   "source": "Yahoo Finance"
- },
- {
-  "name": "AVGO",
-  "ticker": "AVGO",
-  "bank": "Citigroup",
-  "rec": "Buy",
-  "prev": "$500",
-  "new": "$515",
-  "date": "2026-09-04",
-  "source": "Yahoo Finance"
  }
 ]
