@@ -1108,15 +1108,5 @@
   "new": "$360",
   "date": "2026-09-16",
   "source": "Yahoo Finance"
- },
- {
-  "name": "ميتا بلاتفورمز",
-  "ticker": "META",
-  "bank": "JPMorgan",
-  "rec": "Overweight",
-  "prev": "$640",
-  "new": "$820",
-  "date": "2026-09-10",
-  "source": "Yahoo Finance"
  }
 ]
