@@ -1,5 +1,135 @@
 [
  {
+  "name": "إيلي ليلي",
+  "ticker": "LLY",
+  "bank": "JPMorgan",
+  "rec": "Overweight",
+  "prev": "$1,650",
+  "new": "$1,750",
+  "date": "2026-12-08",
+  "source": "Yahoo Finance"
+ },
+ {
+  "name": "NVDA",
+  "ticker": "NVDA",
+  "bank": "Citigroup",
+  "rec": "Buy",
+  "prev": "$240",
+  "new": "$190",
+  "date": "2026-12-07",
+  "source": "Yahoo Finance"
+ },
+ {
+  "name": "TSLA",
+  "ticker": "TSLA",
+  "bank": "JPMorgan",
+  "rec": "Neutral",
+  "prev": "$430",
+  "new": "$380",
+  "date": "2026-12-07",
+  "source": "Yahoo Finance"
+ },
+ {
+  "name": "ويسترن ديجيتال",
+  "ticker": "WDC",
+  "bank": "Morgan Stanley",
+  "rec": "Overweight",
+  "prev": "$668",
+  "new": "$620",
+  "date": "2026-12-07",
+  "source": "Yahoo Finance"
+ },
+ {
+  "name": "TSLA",
+  "ticker": "TSLA",
+  "bank": "Morgan Stanley",
+  "rec": "Neutral",
+  "prev": "$410",
+  "new": "$440",
+  "date": "2026-12-04",
+  "source": "Yahoo Finance"
+ },
+ {
+  "name": "مايكرون",
+  "ticker": "MU",
+  "bank": "Goldman Sachs",
+  "rec": "Buy",
+  "prev": "$1,250",
+  "new": "$1,100",
+  "date": "2026-12-03",
+  "source": "Yahoo Finance"
+ },
+ {
+  "name": "ميتا بلاتفورمز",
+  "ticker": "META",
+  "bank": "JPMorgan",
+  "rec": "Overweight",
+  "prev": "$940",
+  "new": "$775",
+  "date": "2026-11-24",
+  "source": "Yahoo Finance"
+ },
+ {
+  "name": "ميتا بلاتفورمز",
+  "ticker": "META",
+  "bank": "Morgan Stanley",
+  "rec": "Overweight",
+  "prev": "$820",
+  "new": "$720",
+  "date": "2026-11-23",
+  "source": "Yahoo Finance"
+ },
+ {
+  "name": "NVDA",
+  "ticker": "NVDA",
+  "bank": "Citigroup",
+  "rec": "Buy",
+  "prev": "$225",
+  "new": "$240",
+  "date": "2026-11-23",
+  "source": "Yahoo Finance"
+ },
+ {
+  "name": "NVDA",
+  "ticker": "NVDA",
+  "bank": "JPMorgan",
+  "rec": "Overweight",
+  "prev": "$215",
+  "new": "$230",
+  "date": "2026-11-18",
+  "source": "Yahoo Finance"
+ },
+ {
+  "name": "NVDA",
+  "ticker": "NVDA",
+  "bank": "Wells Fargo",
+  "rec": "Overweight",
+  "prev": "$300",
+  "new": "$250",
+  "date": "2026-11-18",
+  "source": "Yahoo Finance"
+ },
+ {
+  "name": "NVDA",
+  "ticker": "NVDA",
+  "bank": "Morgan Stanley",
+  "rec": "Overweight",
+  "prev": "$267",
+  "new": "$260",
+  "date": "2026-11-18",
+  "source": "Yahoo Finance"
+ },
+ {
+  "name": "NVDA",
+  "ticker": "NVDA",
+  "bank": "Morgan Stanley",
+  "rec": "Overweight",
+  "prev": "$300",
+  "new": "$267",
+  "date": "2026-11-16",
+  "source": "Yahoo Finance"
+ },
+ {
   "name": "NVDA",
   "ticker": "NVDA",
   "bank": "Goldman Sachs",
@@ -1047,26 +1177,6 @@
   "prev": "$820",
   "new": "$920",
   "date": "2026-09-24",
-  "source": "Yahoo Finance"
- },
- {
-  "name": "مايكرون",
-  "ticker": "MU",
-  "bank": "Wells Fargo",
-  "rec": "Overweight",
-  "prev": "$1,525",
-  "new": "$1,400",
-  "date": "2026-09-23",
-  "source": "Yahoo Finance"
- },
- {
-  "name": "مايكرون",
-  "ticker": "MU",
-  "bank": "Citigroup",
-  "rec": "Buy",
-  "prev": "$1,150",
-  "new": "$1,300",
-  "date": "2026-09-23",
   "source": "Yahoo Finance"
  }
 ]
