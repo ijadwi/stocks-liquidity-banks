@@ -1158,25 +1158,5 @@
   "new": "$415",
   "date": "2026-09-28",
   "source": "Yahoo Finance"
- },
- {
-  "name": "كورويف",
-  "ticker": "CRWV",
-  "bank": "JPMorgan",
-  "rec": "Overweight",
-  "prev": "$120",
-  "new": "$125",
-  "date": "2026-09-24",
-  "source": "Yahoo Finance"
- },
- {
-  "name": "ميتا بلاتفورمز",
-  "ticker": "META",
-  "bank": "JPMorgan",
-  "rec": "Overweight",
-  "prev": "$820",
-  "new": "$920",
-  "date": "2026-09-24",
-  "source": "Yahoo Finance"
  }
 ]
