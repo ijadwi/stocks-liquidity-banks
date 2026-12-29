@@ -1118,45 +1118,5 @@
   "new": "$1,200",
   "date": "2026-10-01",
   "source": "Yahoo Finance"
- },
- {
-  "name": "AAPL",
-  "ticker": "AAPL",
-  "bank": "Morgan Stanley",
-  "rec": "Overweight",
-  "prev": "$360",
-  "new": "$360",
-  "date": "2026-09-29",
-  "source": "Yahoo Finance"
- },
- {
-  "name": "إم إس سي آي",
-  "ticker": "MSCI",
-  "bank": "Wells Fargo",
-  "rec": "Overweight",
-  "prev": "$690",
-  "new": "$685",
-  "date": "2026-09-29",
-  "source": "Yahoo Finance"
- },
- {
-  "name": "إيلي ليلي",
-  "ticker": "LLY",
-  "bank": "JPMorgan",
-  "rec": "Overweight",
-  "prev": "$1,400",
-  "new": "$1,500",
-  "date": "2026-09-28",
-  "source": "Yahoo Finance"
- },
- {
-  "name": "TSLA",
-  "ticker": "TSLA",
-  "bank": "JPMorgan",
-  "rec": "Neutral",
-  "prev": "$445",
-  "new": "$415",
-  "date": "2026-09-28",
-  "source": "Yahoo Finance"
  }
 ]
