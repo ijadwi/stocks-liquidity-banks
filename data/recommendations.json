@@ -1068,55 +1068,5 @@
   "new": "$118",
   "date": "2026-10-02",
   "source": "Yahoo Finance"
- },
- {
-  "name": "مايكرون",
-  "ticker": "MU",
-  "bank": "Goldman Sachs",
-  "rec": "Neutral",
-  "prev": "$1,100",
-  "new": "$1,250",
-  "date": "2026-10-01",
-  "source": "Yahoo/GuruFocus"
- },
- {
-  "name": "مايكرون",
-  "ticker": "MU",
-  "bank": "Bank of America",
-  "rec": "Buy",
-  "prev": "-",
-  "new": "$1,550",
-  "date": "2026-10-01",
-  "source": "BofA Research"
- },
- {
-  "name": "AAPL",
-  "ticker": "AAPL",
-  "bank": "Morgan Stanley",
-  "rec": "Overweight",
-  "prev": "$360",
-  "new": "$355",
-  "date": "2026-10-01",
-  "source": "Yahoo Finance"
- },
- {
-  "name": "MSFT",
-  "ticker": "MSFT",
-  "bank": "Wells Fargo",
-  "rec": "Overweight",
-  "prev": "$700",
-  "new": "$725",
-  "date": "2026-10-01",
-  "source": "Yahoo Finance"
- },
- {
-  "name": "مايكرون",
-  "ticker": "MU",
-  "bank": "Morgan Stanley",
-  "rec": "Overweight",
-  "prev": "$1,200",
-  "new": "$1,200",
-  "date": "2026-10-01",
-  "source": "Yahoo Finance"
  }
 ]
