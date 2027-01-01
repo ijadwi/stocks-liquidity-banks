@@ -1058,15 +1058,5 @@
   "new": "$92",
   "date": "2026-10-05",
   "source": "Yahoo Finance"
- },
- {
-  "name": "تريد ويب",
-  "ticker": "TW",
-  "bank": "Wells Fargo",
-  "rec": "Overweight",
-  "prev": "-",
-  "new": "$118",
-  "date": "2026-10-02",
-  "source": "Yahoo Finance"
  }
 ]
